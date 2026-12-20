@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "northpose-tracker"
+version = "0.1.0"
+description = "Model-free 6D object tracking from point clouds: click seed, ICP/Kabsch, Kalman, occlusion re-acquisition, voxel mesh"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.11"
+keywords = ["6d-pose", "object-tracking", "point-cloud", "icp", "computer-vision", "robotics"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+northpose-tracker = "northpose_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
