@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0A1F44"/>
+<g font-family="sans-serif" font-size="19" fill="#FFFFFF" text-anchor="middle">
+<g><rect x="30" y="110" width="180" height="80" rx="12" fill="#12306B" stroke="#C9A227"/><text x="120" y="145">Depth frame</text><text x="120" y="172" fill="#C9A227">RealSense / mock</text></g>
+<g><rect x="260" y="110" width="180" height="80" rx="12" fill="#12306B" stroke="#C9A227"/><text x="350" y="145">Click seed</text><text x="350" y="172" fill="#C9A227">segmentation</text></g>
+<g><rect x="490" y="110" width="180" height="80" rx="12" fill="#12306B" stroke="#C9A227"/><text x="580" y="145">ICP + Kabsch</text><text x="580" y="172" fill="#C9A227">6D pose</text></g>
+<g><rect x="720" y="110" width="180" height="80" rx="12" fill="#12306B" stroke="#C9A227"/><text x="810" y="145">Kalman + IDs</text><text x="810" y="172" fill="#C9A227">multi-object</text></g>
+<g><rect x="950" y="110" width="220" height="80" rx="12" fill="#12306B" stroke="#C9A227"/><text x="1060" y="145">Voxel mesh / OBJ</text><text x="1060" y="172" fill="#C9A227">re-acquisition</text></g>
+</g>
+<g stroke="#C9A227" stroke-width="3"><path d="M210 150 H255"/><path d="M440 150 H485"/><path d="M670 150 H715"/><path d="M900 150 H945"/></g>
+<text x="600" y="60" fill="#C9A227" font-family="sans-serif" font-size="26" text-anchor="middle">NorthPose Tracker architecture</text>
+<text x="600" y="250" fill="#D7DEEA" font-family="sans-serif" font-size="18" text-anchor="middle">Occluded? Kalman predicts, shape descriptor re-acquires when the object returns.</text>
+</svg>
